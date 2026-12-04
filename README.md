@@ -7,7 +7,7 @@ I work on web applications with React frontends and Python (FastAPI) backends.
 ### [ResQNet Food Bank Allocation](https://github.com/iraiyanbu882-rgb/food-bank)
 An operations dashboard for planning food bank allocation, using a mixed-integer optimization model (OR-Tools with the SCIP solver).
 
-**Built with:** React, Vite, FastAPI, Python, OR-Tools · [Live demo](https://foodbank-three.vercel.app)
+**Built with:** React, Vite, FastAPI, Python, OR-Tools · [Live demo](https://food-bank-55ak.vercel.app/)
 
 ### [Arutperunjothi Trust Website](https://github.com/iraiyanbu882-rgb/Arutperunjothi)
 A responsive English/Tamil charity website with member sign-in, membership applications and a Cashfree checkout integration (disabled by default).

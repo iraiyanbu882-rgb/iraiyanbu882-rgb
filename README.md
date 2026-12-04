@@ -10,8 +10,7 @@
 ### 🚀 What I am up to
 
 - 🔭 Projects: [ResQNet Food Bank Allocation](https://github.com/iraiyanbu882-rgb/food-bank) and [Arutperunjothi Trust website](https://github.com/iraiyanbu882-rgb/Arutperunjothi)
-- 🌱 Currently learning: [topics]
-- ⚡ Fun fact: [fun fact]
+
 
 ### 💼 Journey so far
 

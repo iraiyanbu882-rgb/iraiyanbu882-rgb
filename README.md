@@ -1,73 +1,24 @@
-# 👋 Hi, I'm Iraiy Anbu
+# Hi, I'm Iraiyanbu 👋
 
-### AI/ML Enthusiast | Full-Stack Developer | B.Tech Student
+I work on web applications with React frontends and Python (FastAPI) backends.
 
-I enjoy building practical software applications and exploring how Artificial Intelligence and Machine Learning can solve real-world problems.
+## Featured projects
 
-- 🔭 Exploring AI/ML and Full-Stack Development
-- 🌱 Learning Machine Learning, Python and Backend Development
-- 💡 Interested in AI-powered applications and intelligent systems
-- 💻 Building projects that combine software engineering and AI
-- 🎯 Aspiring Software Developer
+### [ResQNet Food Bank Allocation](https://github.com/iraiyanbu882-rgb/food-bank)
+An operations dashboard for planning food bank allocation, using a mixed-integer optimization model (OR-Tools with the SCIP solver).
 
----
+**Built with:** React, Vite, FastAPI, Python, OR-Tools · [Live demo](https://foodbank-three.vercel.app)
 
-## 🛠️ Technical Skills
+### [Arutperunjothi Trust Website](https://github.com/iraiyanbu882-rgb/Arutperunjothi)
+A responsive English/Tamil charity website with member sign-in, membership applications and a Cashfree checkout integration (disabled by default).
 
-**Programming Languages**
-- Python, C, C++
+**Built with:** React, Vite, FastAPI, SQLAlchemy, SQLite · [Live site](https://arutperunjothi.vercel.app)
 
-**Web Development**
-- HTML, CSS, JavaScript, PHP, FastAPI
-
-**Databases**
-- MySQL, MongoDB
-
-**AI & Machine Learning**
-- NumPy, Pandas, Scikit-learn, PyTorch
-
-**Tools & Platforms**
-- Git, GitHub, VS Code, Jupyter Notebook
-
----
-
-## 🚀 Featured Projects
-
-### 1. Food Bank Resource Allocation Optimization
-An optimization-based solution for efficiently distributing food donations across distribution centers while minimizing waste and addressing regional demand.
-
-**Technologies:** Python, Google OR-Tools, Optimization
-
-### 2. Cricket AI Recommendation System
-A real-time cricket decision-support system designed to provide useful recommendations to the dugout using ball-by-ball match data.
-
-**Technologies:** Python, Data Analysis, Machine Learning
-
-### 3. HealEasy – AI Hospital Assistant
-An AI-powered hospital assistance application designed to guide patients and improve hospital workflows.
-
-**Technologies:** Python, FastAPI, AWS Bedrock, DynamoDB
-
-### 4. RNA 3D Structure Prediction
-A deep learning project exploring RNA sequence-based 3D structure coordinate prediction.
-
-**Technologies:** Python, PyTorch, Deep Learning
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=iraiyanbu882-rgb&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iraiyanbu882-rgb&layout=compact&theme=tokyonight)
-
----
-
-## 🤝 Connect With Me
-
-- GitHub: https://github.com/iraiyanbu882-rgb
-- LinkedIn: Add your LinkedIn profile URL
-
----
-
-⭐ Always learning, building and improving!
+## Tools used in these projects
+<p>
+  <img src="https://skillicons.dev/icons?i=py,fastapi,react,vite,sqlite" alt="Python, FastAPI, React, Vite, SQLite" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/OR--Tools-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="OR-Tools" />
+</p>

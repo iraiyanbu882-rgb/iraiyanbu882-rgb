@@ -24,7 +24,7 @@
 | [food-bank](https://github.com/iraiyanbu882-rgb/food-bank) | Food bank allocation planning with an OR-Tools optimization model | [Demo](https://foodbank-three.vercel.app) |
 | [Arutperunjothi](https://github.com/iraiyanbu882-rgb/Arutperunjothi) | Bilingual English/Tamil charity website | [Site](https://arutperunjothi.vercel.app) |
 
-### 💻 Tech stack
+### 💻 
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,java,cpp,html,css,react,linux,fastapi,vite,sqlite" alt="Python, Java, C++, HTML, CSS, React, Linux, FastAPI, Vite, SQLite" />

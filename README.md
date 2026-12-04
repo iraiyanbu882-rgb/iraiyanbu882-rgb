@@ -42,12 +42,4 @@
   <a href="https://www.skillrack.com/faces/resume.xhtml?id=588880&key=8cce061eef628d2a69e6d01dbbb0aa495137a6e3"><img src="https://img.shields.io/badge/SkillRack-Profile-0A7E3D?style=for-the-badge" alt="SkillRack profile" /></a>
 </p>
 
-### 📈 GitHub stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=iraiyanbu882-rgb&show_icons=true&theme=dark&title_color=D35400&icon_color=C0392B&text_color=ffffff&bg_color=0d1117&border_color=C0392B" alt="GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=iraiyanbu882-rgb&bg_color=0d1117&color=ffffff&line=D35400&point=ffffff&area=true&hide_border=true" alt="Contribution graph" />
-</p>

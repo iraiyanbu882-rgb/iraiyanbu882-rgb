@@ -2,14 +2,8 @@
 
 <p align="center">
   <b>Artificial Intelligence and Data Science Student | Backend Developer and AI Engineer</b><br/>
-  I build web applications with React and FastAPI.
 </p>
 
----
-
-### 🚀 What I am up to
-
-- 🔭 Projects: [ResQNet Food Bank Allocation](https://github.com/iraiyanbu882-rgb/food-bank) and [Arutperunjothi Trust website](https://github.com/iraiyanbu882-rgb/Arutperunjothi)
 
 ### 💼 Journey so far
 
@@ -30,7 +24,9 @@
   <img src="https://skillicons.dev/icons?i=py,java,cpp,html,css,react,linux,fastapi,vite,sqlite" alt="Python, Java, C++, HTML, CSS, React, Linux, FastAPI, Vite, SQLite" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
+  
+
+
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
   <img src="https://img.shields.io/badge/OR--Tools-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="OR-Tools" />
 </p>

@@ -1,5 +1,7 @@
 # 💫 About Me:
-Hi! I'm Iraiyanbu, a Full-Stack Web Developer with 3 years of experience in building, developing, and maintaining websites.<br><br>I specialize in HTML, CSS, Core PHP, and MySQL, with additional experience in SEO and website optimization. I'm passionate about exploring new technologies, solving real-world problems, and building practical web applications.<br><br>Currently, I'm expanding my knowledge in Python, AI/ML, and backend development while continuously improving my development skills.<br><br>**Let's connect and build something amazing!**
+I'm Irai, an aspiring AI Developer passionate about building intelligent applications and solving real-world problems through Artificial Intelligence and Machine Learning. Experienced in Python, web development, and backend technologies, with a strong interest in AI-driven solutions, data science, and emerging technologies. Constantly learning, experimenting, and transforming ideas into practical applications.
+
+**Building Intelligence. Creating Impact.**
 
 
 ## 🌐 Socials:

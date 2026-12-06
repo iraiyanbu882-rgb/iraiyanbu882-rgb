@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Irai, an aspiring AI Developer passionate about building intelligent applications and solving real-world problems through Artificial Intelligence and Machine Learning. Experienced in Python, web development, and backend technologies, with a strong interest in AI-driven solutions, data science, and emerging technologies. Constantly learning, experimenting, and transforming ideas into practical applications.
+I'm Iraiyanbu, an aspiring AI Developer passionate about building intelligent applications and solving real-world problems through Artificial Intelligence and Machine Learning. Experienced in Python, web development, and backend technologies, with a strong interest in AI-driven solutions, data science, and emerging technologies. Constantly learning, experimenting, and transforming ideas into practical applications.
 
 **Building Intelligence. Creating Impact.**
 
